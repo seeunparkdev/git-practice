@@ -1,3 +1,4 @@
 - git status
 - git restore
 - git merge
+- git revert
